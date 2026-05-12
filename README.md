@@ -166,6 +166,7 @@ A collection of awesome things regarding the React ecosystem.
 
 #### React Forms
 
+- [dashforge](https://github.com/kensaadi/dashforge) - Composable form library for React + Material UI. Per-field subscriptions, RBAC built-in, dependent fields, full TypeScript support.
 - [react-hook-form](https://github.com/react-hook-form/react-hook-form) - React Hooks for form state management and validation
 - [react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) - A React component for building Web forms from JSON Schema
 - [formily](https://github.com/alibaba/formily) - Alibaba Group Unified Form Solution
